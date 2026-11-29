@@ -214,7 +214,7 @@ server.registerTool(
       "Search Google Maps or look up known place IDs. Returns one row per place with name, phone, website, address, coordinates, categories, rating, review count, hours, and attributes.",
     annotations: {
       title: "Search Google Maps places",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
