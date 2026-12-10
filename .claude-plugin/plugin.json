@@ -1,0 +1,48 @@
+{
+  "name": "mamba-google-maps-places-scraper",
+  "displayName": "Google Maps Places Scraper",
+  "version": "1.0.3",
+  "description": "MCP server for Google Maps Places Scraper: search Google Maps and get one row per place.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/google-maps-places-scraper",
+  "repository": "https://github.com/mambalabsdev/mcp-google-maps-places-scraper",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google-maps",
+    "places",
+    "local-business",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/google-maps-places-scraper",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-google-maps-places-scraper/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-google-maps-places-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-google-maps-places-scraper@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

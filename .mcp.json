@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-google-maps-places-scraper"
+        "@mambalabsdev/mcp-google-maps-places-scraper@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
