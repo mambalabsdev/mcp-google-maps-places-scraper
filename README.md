@@ -81,6 +81,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `places` | array | no | Optional. Look up places you already know: a ChIJ place ID, or a Google Maps place URL. Each costs one place row. |
 | `max_places_per_search` | number | no | Whole number from 1 to 500. Default 20. Google stops most searches between 120 and 200 places. |
 | `only_country` | string | no | Optional 2 letter country code, such as DE. Places in other countries are dropped and not charged. A search for Berlin can otherwise return Berlin, New Jersey, on later pages. |
+| `verify_website` | boolean | no | Default false. Opens each place's website once and reports whether it is live, where it lands, and whether it lands on the same domain. No extra charge. |
 | `dedupe` | boolean | no | yes or no. Default yes: a place found twice in a run is returned and charged once. |
 | `language` | string | no | Language code for names and categories, such as en or de. Default en. |
 | `results_country` | string | no | 2 letter code Google uses to tailor results. Default us. It does not limit results to that country; use only_country for that. |

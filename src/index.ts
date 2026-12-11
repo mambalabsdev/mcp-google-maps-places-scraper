@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search Google Maps places",
     description:
-      "Search Google Maps or look up known place IDs. Returns one row per place with name, phone, website, address, coordinates, categories, rating, review count, hours, and attributes.",
+      "Search Google Maps or look up known place IDs. Returns one row per place with name, phone, website, address, coordinates, categories, rating, review count, hours, and attributes. With verify_website, each listed website is checked live or dead and for a redirect to another domain.",
     annotations: {
       title: "Search Google Maps places",
       readOnlyHint: false,
@@ -225,6 +225,7 @@ server.registerTool(
       places: z.array(z.string()).optional().describe("Optional. Look up places you already know: a ChIJ place ID, or a Google Maps place URL. Each costs one place row."),
       max_places_per_search: z.number().optional().describe("Whole number from 1 to 500. Default 20. Google stops most searches between 120 and 200 places."),
       only_country: z.string().optional().describe("Optional 2 letter country code, such as DE. Places in other countries are dropped and not charged. A search for Berlin can otherwise return Berlin, New Jersey, on later pages."),
+      verify_website: z.boolean().optional().describe("Default false. Opens each place's website once and adds website_live, website_http_status, website_final_url, website_final_domain, and website_domain_match. No extra charge."),
       dedupe: z.boolean().optional().describe("yes or no. Default yes: a place found twice in a run is returned and charged once."),
       language: z.string().optional().describe("Language code for names and categories, such as en or de. Default en."),
       results_country: z.string().optional().describe("2 letter code Google uses to tailor results. Default us. It does not limit results to that country; use only_country for that."),
