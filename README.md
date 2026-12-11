@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Google Maps Places Scraper actor on Apify. Google Maps place data as rows.
 
+![Google Maps Places Scraper output sample](docs/screenshots/google-maps-places-scraper.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
