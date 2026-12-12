@@ -1,7 +1,7 @@
 {
   "name": "mamba-google-maps-places-scraper",
   "displayName": "Google Maps Places Scraper",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Google Maps Places Scraper: search Google Maps and get one row per place.",
   "author": {
     "name": "Mamba Labs",
@@ -38,7 +38,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-google-maps-places-scraper@1.0.3"
+        "@mambalabsdev/mcp-google-maps-places-scraper@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
